@@ -4,7 +4,7 @@ from flet import *
 class IncrementCounter():
     def __init__(self, text: str, start_number: int= 0):
         
-        super().__init__()
+        # super().__init__()
         self.text = text
         self.counter = start_number
         self.text_number: Text = Text(value=str(start_number), size=40)
@@ -28,7 +28,7 @@ def main(page: Page):
 
 
     p = IncrementCounter('People')
-    a = IncrementCounter('Animals')
+    a = IncrementCounter('Animals', 10)
     k = IncrementCounter('Kids')
 
     page.add(p.build(), a.build(), k.build())
